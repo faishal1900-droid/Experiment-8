@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Employee Profile Cards</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+        margin: 0;
+        padding: 40px 20px;
+      }
+      .container {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 24px;
+        flex-wrap: wrap;
+      }
+      .card {
+        background-color: #ffffff;
+        width: 240px;
+        padding: 25px 15px;
+        text-align: center;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      }
+      .avatar {
+        width: 72px;
+        height: 72px;
+        line-height: 72px;
+        margin: 0 auto 15px;
+        border-radius: 50%;
+        background-color: #007bff;
+        color: #ffffff;
+        font-size: 22px;
+        font-weight: bold;
+      }
+      .card h3 {
+        margin: 8px 0 6px;
+        color: #111111;
+      }
+      .card p {
+        margin: 4px 0;
+        font-size: 13px;
+        color: #555555;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="card">
+        <div class="avatar">JK</div>
+        <h3>Faisal Khan</h3>
+        <p>B.Tech - CSE</p>
+        <p>Roll No: 123456789</p>
+        <p>1st Year</p>
+      </div>
+      <div class="card">
+        <div class="avatar">AR</div>
+        <h3>Jay Sharma</h3>
+        <p>B.Tech - IT</p>
+        <p>Roll No: 20265245</p>
+        <p>2nd Year</p>
+      </div>
+      <div class="card">
+        <div class="avatar">RK</div>
+        <h3>Rohit Kumar</h3>
+        <p>B.Tech - ECE</p>
+        <p>Roll No: 252525265</p>
+        <p>3rd Year</p>
+      </div>
+    </div>
+  </body>
+</html>
